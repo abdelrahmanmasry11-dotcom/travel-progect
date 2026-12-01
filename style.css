@@ -47,18 +47,182 @@ nav ul li a{
 nav ul li a:hover{
     color: rgb(227, 13, 13);
 }
-main div{
-border-radius: 50px;}
-main div img{
- padding-right: 40px;
-height: 450px;
-width: 300px;
+/*hero section*/
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 5%;
+    color: aliceblue;
+    background-color: black;
+    border-radius: 20px;
 }
-main div p{
-    font-weight:bold ;
+.hero_continent{
+    padding-right:5% ;
+
 }
-main div button{
-    background-color: brown;
+.hero h1{
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+.hero_img img{
+    width: 400px;
+}
+.hero_button{
+    border-radius: 15px;
+    color: whitesmoke;
+    background-color: #df6508;
+    padding: 20px;
     font-weight: bold;
+    transition: 0.5s;
+}
+.hero_button:hover{
+    background-color: bisque;
+    color: #070303;
+}
+/* features */
+.features{
+    display: flex;
+    justify-content: space-between;
+    height: 600px;
+    gap:30px;
+    margin-top: 140px;
+    margin-bottom: 140px;
+    color: aliceblue;
+}
+#feature1{
+    height: 100%;
+    background-image: url("images/section\ 2/airplane.png");
+    background-position: center;
+    text-align: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 2rem;
+}
+#features_left_side{
+    width: 50%;
+}
+#features_right_side{
+  flex-direction: column;
+  display: flex;
+  gap: 30px;
+  width:50%;
+}
+#feature2{
+    height: 50%;
+    width: 100%;
+    background-image: url("images/section\ 2/map.png");
+    background-position: center;
+    text-align: left;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 2rem;
+}
+#feature3{
+    height:50%;
+    width: 100%;    
+    background-image: url("images/section\ 2/travel.png");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 2rem;
+}
+/* sevice control */
+.service{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    text-align: center;
+    margin-bottom: 140px;
+
+}
+.service div h2{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.service div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.service div div{
+    border-radius: 15%;
+    background-color: rgb(97, 167, 229);
+    padding: 40px;
+    width: fit-content;
+    margin-bottom: 40px;
+}
+.service img{
+    width: 100px;
+}
+/* footer */
+footer{
+    padding: 0 5rem;
+    background-color: rgba(72, 70, 70, 0.452);
+}
+.footernav{
+    nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     
+}
+.logofooter{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.logofooter i{
+    font-size: 30px;
+    color: rgb(234, 106, 8);
+}
+.logofooter span{
+    font-size: 30px;
+    font-weight: bold;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 8px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+nav ul li a:hover{
+    color: rgb(227, 13, 13);
+}
+}
+.footerecontact{
+    display: flex;
+justify-content: space-between;
+}
+.footerecontact div ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 35px;
+}
+#logof1 a:hover{
+    color: rgb(197, 210, 6);
 }
